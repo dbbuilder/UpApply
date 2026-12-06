@@ -6,7 +6,7 @@ Copies <kit>/build/<writer>.json to api/app/voice/<writer>.json and stamps the k
 commit into it as "kit_version". The kit holds voice only, never facts.
 
 Usage:
-    python scripts/sync_voice_kit.py [--writer chris] [--kit /Users/admin/dev2/sv/writing-style]
+    python scripts/sync_voice_kit.py [--writer chris] [--kit /Users/admin/dev2/startupvision/marketing/design-systems/writing-style]
 
 Changing the voice: update the kit, tag it, re-run this script, open a PR with the new JSON.
 """
@@ -16,7 +16,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-DEFAULT_KIT = "/Users/admin/dev2/sv/writing-style"
+DEFAULT_KIT = "/Users/admin/dev2/startupvision/marketing/design-systems/writing-style"
 VOICE_DIR = Path(__file__).resolve().parents[1] / "api" / "app" / "voice"
 
 
